@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Início — finhub-backup</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+  h1 { font-size: 1.5rem; letter-spacing: -0.01em; margin-bottom: .25rem; }
+  h2 { font-size: 1.05rem; margin-top: 2rem; }
+  p, li { color: #333; } @media (prefers-color-scheme: dark) { p, li { color: #c9c9c9; } }
+  .sub { color: #777; margin-top: 0; }
+  nav { margin-top: 3rem; font-size: .9rem; } nav a { margin-right: 1rem; }
+</style>
+<h1>finhub-backup</h1>
+<p class="sub">Ferramenta pessoal de backup. Um usuário: o próprio autor.</p>
+<p><strong>finhub-backup</strong> é um script que copia, uma vez por dia, os arquivos de
+dados de um servidor privado para o Google Drive do próprio autor. Serve para que esses
+arquivos não existam num disco só.</p>
+<h2>Quem usa</h2>
+<p>Uma pessoa: o autor. Não é um produto, não tem cadastro, não tem outros usuários e não
+é oferecido a terceiros. O aplicativo OAuth existe apenas para que o script possa escrever
+na conta de Drive do próprio autor sem intervenção manual.</p>
+<h2>O que ele faz, exatamente</h2>
+<p>Gera um pacote comprimido de cerca de 18 MB com bancos de dados e arquivos de
+configuração do próprio servidor, envia esse pacote para uma pasta do Drive criada por ele
+mesmo, e apaga os pacotes mais antigos conforme uma política de retenção.</p>
+<h2>Acesso solicitado</h2>
+<p>Apenas o escopo <code>drive.file</code>, que dá acesso somente aos arquivos que o próprio
+aplicativo cria. Ele não consegue ler, listar nem modificar nenhum outro arquivo do Drive.</p>
+<h2>Código</h2>
+<p>O envio é feito por <a href="https://rclone.org">rclone</a>, software livre.
+Contato pelo <a href="https://github.com/paulovandeveld">GitHub do autor</a>.</p>
+<nav><a href="./">Início</a><a href="./privacidade.html">Privacidade</a><a href="./termos.html">Termos</a></nav>
